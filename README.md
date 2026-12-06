@@ -2,7 +2,7 @@
 
 # Hi there, I'm Harihsh Ramm
 
-**Frontend Developer • UI/UX Designer • Full-Stack Builder**
+**Frontend Developer • UI/UX Designer**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Happiestsad-181717?style=for-the-badge&logo=github)](https://github.com/Happiestsad)
 
