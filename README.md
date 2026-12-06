@@ -42,6 +42,8 @@ I am a developer focused on bridging clean, user-centric design with functional 
 
 - **Competitor Ad & Pricing Scraper** — A Python tool built with `BeautifulSoup`, `Pydantic`, and `Gemini` to extract structured pricing and promotional copy from web pages into clean JSON datasets.
 - **Bayesian A/B Testing Calculator** — A `JavaScript` tool to analyze A/B experiments, calculate conversion probabilities, and identify winning variations using Bayesian statistics.
+- **PulseLens** – Customer Sentiment Analyzer — A full-stack web application built with `Python`, `Starlette`, `Uvicorn`, and `JavaScript` to analyze customer reviews, classify feedback into positive, negative, and neutral sentiments, and provide explainable word-level insights, aspect-based sentiment analysis, and interactive visualizations.
+- **Election Analysis & Prediction System** — A Python-based machine learning application built with `Streamlit`, `Pandas`, `NumPy`, and `Scikit`-learn to predict election winners, analyze electoral trends, and visualize key insights through interactive dashboards and model performance metrics.
 ---
 
 <div align="center">
