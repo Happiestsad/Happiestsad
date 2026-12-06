@@ -1,8 +1,10 @@
 <div align="center">
 
-# Hi there, I'm Harihsh Ramm
+# Hi there, I'm Harihsh Ramm 👋
 
 **Frontend Developer • UI/UX Designer**
+
+*Bridging clean, user-centric design with scalable full-stack engineering.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Happiestsad-181717?style=for-the-badge&logo=github)](https://github.com/Happiestsad)
 
@@ -10,42 +12,63 @@
 
 ---
 
-### About Me
+### 🧑‍💻 About Me
 
-I am a developer focused on bridging clean, user-centric design with functional code. From wireframing interfaces in **Figma** to building responsive web applications and automated backend tools, I enjoy turning ideas into polished digital products.
+I am a developer focused on transforming ideas into polished digital products—from wireframing intuitive interfaces in **Figma** to building responsive web applications and automated backend systems.
 
-- Focused on **Frontend Development** and intuitive **UI/UX design**
-- Building practical scripts, web scrapers, and backend APIs
-- Continuously exploring AI integrations, modern web frameworks, and scalable software architecture
-
----
-
-### Tech Stack & Tools
-
-**Frontend & Design**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-**Backend & Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**Database**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+* 🎨 **Frontend & UI/UX:** Crafting clean, accessible, and responsive user interfaces with a strong eye for visual hierarchy.
+* ⚙️ **Backend & Automation:** Building practical scripts, web scrapers, and data-driven APIs.
+* 🚀 **Continuous Learning:** Exploring AI integrations, modern web frameworks, and scalable software architecture.
 
 ---
 
-### Featured Work
+### 🛠️ Tech Stack & Tools
 
-- **Competitor Ad & Pricing Scraper** — A Python tool built with `BeautifulSoup`, `Pydantic`, and `Gemini` to extract structured pricing and promotional copy from web pages into clean JSON datasets.
-- **Bayesian A/B Testing Calculator** — A `JavaScript` tool to analyze A/B experiments, calculate conversion probabilities, and identify winning variations using Bayesian statistics.
-- **PulseLens** – Customer Sentiment Analyzer — A full-stack web application built with `Python`, `Starlette`, `Uvicorn`, and `JavaScript` to analyze customer reviews, classify feedback into positive, negative, and neutral sentiments, and provide explainable word-level insights, aspect-based sentiment analysis, and interactive visualizations.
-- **Election Analysis & Prediction System** — A Python-based machine learning application built with `Streamlit`, `Pandas`, `NumPy`, and `Scikit`-learn to predict election winners, analyze electoral trends, and visualize key insights through interactive dashboards and model performance metrics.
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <b>Frontend & Design</b><br><br>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /><br>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /><br>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /><br>
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+    </td>
+    <td align="center" width="33%">
+      <b>Backend & Languages</b><br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /><br>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /><br>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    </td>
+    <td align="center" width="33%">
+      <b>Database & Data</b><br><br>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /><br>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /><br>
+      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚀 Featured Work
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **PulseLens**<br>*Customer Sentiment Analyzer* | Full-stack web app that classifies customer reviews (positive, negative, neutral) with explainable word-level insights, aspect-based sentiment analysis, and interactive visualizations. | `Python` `Starlette` `Uvicorn` `JavaScript` |
+| **Election Analysis & Prediction** | Machine learning dashboard that predicts election winners, analyzes electoral trends, and visualizes model performance metrics. | `Python` `Streamlit` `Pandas` `NumPy` `Scikit-Learn` |
+| **Competitor Ad & Pricing Scraper** | Automated extraction pipeline that scrapes promotional copy and pricing from web pages into clean, structured JSON datasets. | `Python` `BeautifulSoup` `Pydantic` `Gemini` |
+| **Bayesian A/B Testing Calculator** | Interactive statistical tool to evaluate A/B experiments, calculate conversion probabilities, and identify winning variations. | `JavaScript` `HTML5` `CSS3` |
+
+---
+
+### 📊 GitHub Overview
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Happiestsad&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</div>
+
 ---
 
 <div align="center">
-  <i>Thanks for stopping by. Feel free to explore my repositories and connect.</i>
+  <sub>Thanks for stopping by! Feel free to explore my repositories and connect.</sub>
 </div>
