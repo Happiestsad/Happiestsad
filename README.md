@@ -41,7 +41,7 @@ I am a developer focused on bridging clean, user-centric design with functional 
 ### Featured Work
 
 - **Competitor Ad & Pricing Scraper** — A Python tool built with `BeautifulSoup`, `Pydantic`, and `Gemini` to extract structured pricing and promotional copy from web pages into clean JSON datasets.
-
+- **Bayesian A/B Testing Calculator** — A `JavaScript` tool to analyze A/B experiments, calculate conversion probabilities, and identify winning variations using Bayesian statistics.
 ---
 
 <div align="center">
