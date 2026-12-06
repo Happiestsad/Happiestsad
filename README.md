@@ -1,96 +1,49 @@
-# 💫 About Me:
-### 🔭 I’m currently working on  
-A Flask-based Medicine Alternative Recommender powered by ML, along with enhancements to my interactive portfolio.
-
-### 👯 I’m looking to collaborate on  
-UI/UX-driven web applications, creative design projects, and ML-powered tools.
-
-### 🤝 I’m looking for help with  
-Model optimization, scalable full-stack deployment, and improving the visual quality of my portfolio.
-
-### 🌱 I’m currently learning  
-Advanced product design, applied machine learning, and full-stack development.
-
-### 💬 Ask me about  
-UI/UX, graphic design, posters, banners, and web development.
-
-### ⚡ Fun fact  
-I can design, develop, and train models within the same workflow.
-
-## 🌐 Socials:
-<p align="center">
-  <a href="mailto:your-email@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-  <a href="https://www.instagram.com/rammharihsh/">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-</p>
-
----
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=yourusername.yourusername)
-
----
-
-# 💻 Tech Stack:
-### 🎨 Frontend
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript" />
-  </a>
-</p>
-
-### 🧩 Backend  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,c" />
-  </a>
-</p>
-
-
-### 🗄️ Databases  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-  </a>
-</p>
-
-### 🎨 Design & Creative Tools  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae" />
-  </a>
-</p>
-
-### 📄 Others  
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=markdown" />
-  </a>
-</p>
-
-
-# 📊 GitHub Stats:
 <div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=Happiestsad&theme=dark&hide_border=false&include_all_commits=false&count_private=false" style="max-width: 100%; height: auto;" />
-  
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Happiestsad&theme=dark&hide_border=false" style="max-width: 100%; height: auto;" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Happiestsad&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" style="max-width: 100%; height: auto;" />
+# Hi there, I'm Harihsh Ramm
+
+**Frontend Developer • UI/UX Designer • Full-Stack Builder**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Happiestsad-181717?style=for-the-badge&logo=github)](https://github.com/Happiestsad)
 
 </div>
 
+---
 
-## 🟡 Contribution graph
+### About Me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Happiestsad/Happiestsad/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Happiestsad/Happiestsad/pacman-output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Happiestsad/Happiestsad/pacman-output/pacman-contribution-graph.svg">
-</picture>
+I am a developer focused on bridging clean, user-centric design with functional code. From wireframing interfaces in **Figma** to building responsive web applications and automated backend tools, I enjoy turning ideas into polished digital products.
 
+- Focused on **Frontend Development** and intuitive **UI/UX design**
+- Building practical scripts, web scrapers, and backend APIs
+- Continuously exploring AI integrations, modern web frameworks, and scalable software architecture
 
-<!--(For adding icons in skills ) https://github.com/tandpfun/skill-icons -->
-<!--(Snake Contribution ) https://github.com/Platane/snk -->
-<!--(Pacman Contribution ) https://github.com/ma-shamshiri/Pacman-Game/blob/master/README.md -->
+---
+
+### Tech Stack & Tools
+
+**Frontend & Design**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+**Backend & Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Database**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+---
+
+### Featured Work
+
+- **Competitor Ad & Pricing Scraper** — A Python tool built with `BeautifulSoup`, `Pydantic`, and `Gemini` to extract structured pricing and promotional copy from web pages into clean JSON datasets.
+
+---
+
+<div align="center">
+  <i>Thanks for stopping by. Feel free to explore my repositories and connect.</i>
+</div>
